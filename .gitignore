@@ -32,6 +32,7 @@ yarn-error.log*
 
 # env files (can opt-in for committing if needed)
 .env*
+!.env.example
 
 # vercel
 .vercel
@@ -39,3 +40,12 @@ yarn-error.log*
 # typescript
 *.tsbuildinfo
 next-env.d.ts
+
+# runtime logs / caches (NSSM service logs, watchdog state, video-id cache)
+/logs/
+
+# machine-specific / private - never publish
+/scripts/now-playing.config.ps1
+CLAUDE.local.md
+/aeom-review-bundle.md
+/src/app/The agent is the chat widget on you.txt
